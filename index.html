@@ -1,12 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>APAZA-AUTOCENTER</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APAZA Auto Center - Catálogo de Repuestos</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- Encabezado de la página -->
+  <header class="encabezado">
+    <div class="header-container">
+      <h1>APAZA Auto Center</h1>
+      <p>Venta de repuestos para autos japoneses. Consultas y pedidos directos por WhatsApp.</p>
+    </div>
+  </header>
+
+  <!-- Filtro por marca -->
+  <section class="filtros-container">
+    <h2>Explorar por marca</h2>
+    <div class="marcas-grid">
+      <a href="#toyota" class="marca-card">Toyota</a>
+      <a href="#nissan" class="marca-card">Nissan</a>
+      <a href="#suzuki" class="marca-card">Suzuki</a>
+      <a href="#todos" class="marca-card">Ver Todos</a>
+    </div>
+  </section>
+
+  <!-- Catálogo de productos -->
+  <main class="catalogo-container" id="todos">
     
+    <!-- Producto 1 (Toyota) -->
+    <article class="producto-card" id="toyota">
+      <div class="badge-marca">Toyota</div>
+      <div class="imagen-container">
+        <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=500&q=80" alt="Filtro de Aceite Toyota">
+      </div>
+      <div class="info-container">
+        <h3>Filtro de Aceite Original</h3>
+        <p class="compatibilidad">Compatibilidad: Corolla / Premio / Allion</p>
+        <p class="precio">75.000 ₲</p>
+        <a class="btn-whatsapp" href="https://wa.me/59597254541?text=Hola%20APAZA%20Auto%20Center,%20quisiera%20consultar%20disponibilidad%20del%20Filtro%20de%20Aceite%20Toyota" target="_blank">
+          <svg class="icon-wa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          <span>Consultar por WhatsApp</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Producto 2 (Nissan) -->
+    <article class="producto-card" id="nissan">
+      <div class="badge-marca">Nissan</div>
+      <div class="imagen-container">
+        <img src="https://images.unsplash.com/photo-1600706432522-e06303f66388?auto=format&fit=crop&w=500&q=80" alt="Pastillas de Freno Nissan">
+      </div>
+      <div class="info-container">
+        <h3>Juego de Pastillas de Freno</h3>
+        <p class="compatibilidad">Compatibilidad: Nissan Sunny / Tiida / March</p>
+        <p class="precio">180.000 ₲</p>
+        <a class="btn-whatsapp" href="https://wa.me/59597254541?text=Hola%20APAZA%20Auto%20Center,%20quisiera%20consultar%20disponibilidad%20de%20las%20Pastillas%20de%20Freno%20Nissan" target="_blank">
+          <svg class="icon-wa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          <span>Consultar por WhatsApp</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Producto 3 (Suzuki) -->
+    <article class="producto-card" id="suzuki">
+      <div class="badge-marca">Suzuki</div>
+      <div class="imagen-container">
+        <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=500&q=80" alt="Amortiguador Delantero Suzuki">
+      </div>
+      <div class="info-container">
+        <h3>Amortiguador Delantero</h3>
+        <p class="compatibilidad">Compatibilidad: Suzuki Swift / Vitara</p>
+        <p class="precio">320.000 ₲</p>
+        <a class="btn-whatsapp" href="https://wa.me/59597254541?text=Hola%20APAZA%20Auto%20Center,%20quisiera%20consultar%20disponibilidad%20del%20Amortiguador%20Suzuki" target="_blank">
+          <svg class="icon-wa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          <span>Consultar por WhatsApp</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Producto 4 (Toyota) -->
+    <article class="producto-card">
+      <div class="badge-marca">Toyota</div>
+      <div class="imagen-container">
+        <img src="https://images.unsplash.com/photo-1552656967-7a0991a13906?auto=format&fit=crop&w=500&q=80" alt="Bujías de Iridio Toyota">
+      </div>
+      <div class="info-container">
+        <h3>Bujías de Iridio (Set x4)</h3>
+        <p class="compatibilidad">Compatibilidad: Toyota Vitz / RunX / Platz</p>
+        <p class="precio">240.000 ₲</p>
+        <a class="btn-whatsapp" href="https://wa.me/59597254541?text=Hola%20APAZA%20Auto%20Center,%20quisiera%20consultar%20disponibilidad%20del%20Set%20de%20Bujias%20Toyota" target="_blank">
+          <svg class="icon-wa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          <span>Consultar por WhatsApp</span>
+        </a>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="btn-float-whatsapp" href="https://wa.me/59597254541?text=Hola%20APAZA%20Auto%20Center,%20necesito%20asesoramiento%20para%20un%20repuesto" target="_blank" title="Contactar por WhatsApp">
+    <svg class="icon-float-wa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+  </a>
+
+  <!-- Pie de página con temática de autos japoneses -->
+  <footer class="pie-pagina">
+    <div class="overlay-footer">
+      <div class="contenido-footer">
+        <h2>APAZA Auto Center</h2>
+        <p class="subtitulo-footer">Especialistas en Repuestos Japoneses</p>
+        <p class="marcas-destacadas">TOYOTA • NISSAN • SUZUKI</p>
+        <p>Ventas e importación de auto repuestos de alta calidad.</p>
+        
+        <a class="btn-footer-whatsapp" href="https://wa.me/59597254541?text=Hola%20APAZA%20Auto%20Center,%20quiero%20hacer%20una%20consulta%20general" target="_blank">
+          <svg class="icon-wa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+          <span>Escríbenos al +595 972 54541</span>
+        </a>
+
+        <div class="copy">
+          <p>&copy; 2026 APAZA Auto Center. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
